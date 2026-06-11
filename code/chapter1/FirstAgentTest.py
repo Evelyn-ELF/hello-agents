@@ -142,10 +142,11 @@ import re
 
 # --- 1. 配置LLM客户端 ---
 # 请根据您使用的服务，将这里替换成对应的凭证和地址
-API_KEY = "YOUR_API_KEY"
-BASE_URL = "YOUR_BASE_URL"
-MODEL_ID = "YOUR_MODEL_ID"
-os.environ['TAVILY_API_KEY'] = "YOUR_TAVILY_API_KEY"
+
+API_KEY = "ms-5763d89c-a583-4a3b-b668-a0e022cdffc5"
+BASE_URL = "https://api-inference.modelscope.cn/v1/"
+MODEL_ID = "Qwen/Qwen3.5-27B"
+os.environ['TAVILY_API_KEY'] = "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"
 
 llm = OpenAICompatibleClient(
     model=MODEL_ID,
