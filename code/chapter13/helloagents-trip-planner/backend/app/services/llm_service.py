@@ -21,8 +21,10 @@ def get_llm() -> HelloAgentsLLM:
         
         # HelloAgentsLLM会自动从环境变量读取配置
         # 包括OPENAI_API_KEY, OPENAI_BASE_URL, OPENAI_MODEL等
-        _llm_instance = HelloAgentsLLM()
-        
+        # _llm_instance = HelloAgentsLLM()
+        #  跳过自动检测，直接使用.env中的配置
+        _llm_instance = HelloAgentsLLM(provider="custom")
+
         print(f"✅ LLM服务初始化成功")
         print(f"   提供商: {_llm_instance.provider}")
         print(f"   模型: {_llm_instance.model}")
